@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+  <external-files-path
+    name="medical_photos"
+    path="Pictures/Medical/Fotos/"/>
+  <external-path
+    name="external_photos"
+    path="Pictures/Medical/Fotos/"/>
+</paths>
